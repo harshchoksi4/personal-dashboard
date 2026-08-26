@@ -1,30 +1,43 @@
-# NYC Bus Planner
+# Personal Dashboard
 
-A personal static GitHub Pages dashboard for planning an Academy Bus Route 36 commute between Airport Plaza in Hazlet and Port Authority in New York City.
+A collection of small, static personal tools published with GitHub Pages.
 
-## What it includes
+## Live site
 
-- Morning planning based on a latest desk-arrival time
-- Normal (12-minute) and conservative (15-minute) drive profiles from home to Airport Plaza
-- Configurable parking/walk, walking, and bus-arrival buffers
-- Return planning from either an office-departure time or a target home-arrival time
-- Separate Monday–Thursday and Friday schedules
-- Settings stored locally in the browser
+- Dashboard: https://harshchoksi4.github.io/personal-dashboard/
 
-## Enable GitHub Pages
+## Tools
 
-1. Open repository **Settings** → **Pages**.
-2. Under **Build and deployment**, select **Deploy from a branch**.
-3. Select branch `main` and folder `/ (root)`.
-4. Click **Save**.
+| Tool | Description | Live URL |
+| --- | --- | --- |
+| NYC Bus Planner | Plans an Academy Bus Route 36 commute between Airport Plaza, Hazlet and Port Authority, NYC. | https://harshchoksi4.github.io/personal-dashboard/nyc-bus-planner/ |
 
-## Schedule source
+## Project structure
 
-The built-in timetable is based on Academy Bus Route 36 PDF schedules effective September 1, 2026. Times are approximate and may change. Check Academy service notices before travel.
+```text
+personal-dashboard/
+├── index.html                    # Dashboard landing page
+├── nyc-bus-planner/
+│   └── index.html                # NYC Bus Planner
+└── README.md
+```
 
-- Monday–Thursday: https://academybus.com/Uploads/CommuterPDFs/Route36toPort_Sept1_2026.pdf
-- Friday: https://academybus.com/Uploads/CommuterPDFs/Route36toPort_Friday_Sept1_2026.pdf
+## Add a new tool
 
-## Updating schedules
+1. Create a folder with a short lowercase name, for example `race-planner`.
+2. Add an `index.html` file inside that folder.
+3. Commit the new file to the `main` branch.
+4. Add a card and link for the new tool in the root `index.html`.
+5. GitHub Pages will publish it at:
 
-Edit the `schedules` object in `index.html`. Northbound entries are `[Airport Plaza departure, Port Authority arrival]`; southbound entries are Port Authority departure times.
+   ```text
+   https://harshchoksi4.github.io/personal-dashboard/race-planner/
+   ```
+
+## GitHub Pages
+
+This repository is configured to publish from the `main` branch and the root folder. Check **Settings → Pages** if the site does not update after a few minutes.
+
+## NYC Bus Planner schedule note
+
+The Bus Planner contains Academy Bus Route 36 timetable data based on schedules effective September 1, 2026. Scheduled times are approximate and can change; always check Academy Bus service notices before travel.
